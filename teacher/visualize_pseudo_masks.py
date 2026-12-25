@@ -33,12 +33,12 @@
 
 실행 예시:
   # 4색: GT, U-Net, MedSAM, MedSAM-multi
-  python visualize_four_pseudo_masks.py \
+  python visualize_pseudo_masks.py \
       --num_colors 4 --p 10 --seed 1 --split V \
       --min_component_ratio 0.05 --box_expand_ratio 0.3
 
   # 3색: GT, U-Net, MedSAM
-  python teacher/visualize_four_pseudo_masks.py --num_colors 3 --p 10 --seed 1 --split V
+  python teacher/visualize_pseudo_masks.py --num_colors 3 --p 10 --seed 1 --split V
 """
 
 import argparse
