@@ -1,0 +1,27 @@
+{
+  "overall": {
+    "n": 860,
+    "n_pred_empty": 48,
+    "n_gt_empty": 0,
+    "dice_mean": 0.7138214094678029,
+    "dice_std": 0.3075930371026485,
+    "dice_median": 0.8622140170818753,
+    "iou_mean": 0.6277004884387658,
+    "iou_std": 0.30883828151954656,
+    "iou_median": 0.7578000935918809,
+    "hd95_mean": 82.22148036949372,
+    "hd95_std": 168.00304726034923,
+    "hd95_median": 17.623123123933276,
+    "n_hd95_nan": 0
+  },
+  "ckpt": "/nfs/team/checkpoints/proposed_p05/seed1.pt",
+  "meta": {
+    "tag": "proposed",
+    "p": 5,
+    "seed": 1,
+    "iterations": 3000,
+    "n_L": 186,
+    "n_U": 3318,
+    "pseudo_csv_sha256": "b50f9df5bd1de9f1f63d79e29347c82b1ca7f487794e0aba941a7ca3f4db1937"
+  }
+}

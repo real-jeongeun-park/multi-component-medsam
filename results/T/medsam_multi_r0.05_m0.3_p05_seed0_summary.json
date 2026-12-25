@@ -1,0 +1,27 @@
+{
+  "overall": {
+    "n": 860,
+    "n_pred_empty": 24,
+    "n_gt_empty": 0,
+    "dice_mean": 0.7664524649279439,
+    "dice_std": 0.2665397039512429,
+    "dice_median": 0.8836349824774157,
+    "iou_mean": 0.6801794373517515,
+    "iou_std": 0.2775050185030583,
+    "iou_median": 0.7915287360389378,
+    "hd95_mean": 65.13346587338008,
+    "hd95_std": 127.62128074825095,
+    "hd95_median": 14.624389852277382,
+    "n_hd95_nan": 0
+  },
+  "ckpt": "/nfs/team/checkpoints/medsam_multi_r0.05_m0.3_p05/seed0.pt",
+  "meta": {
+    "tag": "medsam_multi_0.3_w_no_mask",
+    "p": 5,
+    "seed": 0,
+    "iterations": 3000,
+    "n_L": 186,
+    "n_U": 3398,
+    "pseudo_csv_sha256": "b4433b0bc3f4f4dc2593ef8d965c3ebf4222fe069424309f41bcef801780bdb5"
+  }
+}

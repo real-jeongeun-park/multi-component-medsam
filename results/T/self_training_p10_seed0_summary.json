@@ -1,0 +1,27 @@
+{
+  "overall": {
+    "n": 860,
+    "n_pred_empty": 22,
+    "n_gt_empty": 0,
+    "dice_mean": 0.7690318055860469,
+    "dice_std": 0.27406295556445287,
+    "dice_median": 0.8909051764386323,
+    "iou_mean": 0.686916088082089,
+    "iou_std": 0.28438211668727914,
+    "iou_median": 0.8032727346964414,
+    "hd95_mean": 62.8998486337301,
+    "hd95_std": 123.47574076908,
+    "hd95_median": 16.140004959000304,
+    "n_hd95_nan": 0
+  },
+  "ckpt": "/nfs/team/checkpoints/self_training_p10/seed0.pt",
+  "meta": {
+    "tag": "self_training",
+    "p": 10,
+    "seed": 0,
+    "iterations": 3000,
+    "n_L": 373,
+    "n_U": 3229,
+    "pseudo_csv_sha256": "67ef4cf78fc3889d4eaac28f19be20b5254ef688c538ff0e256dc0f57e5a3452"
+  }
+}

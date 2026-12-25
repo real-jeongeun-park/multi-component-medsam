@@ -1,0 +1,27 @@
+{
+  "overall": {
+    "n": 860,
+    "n_pred_empty": 19,
+    "n_gt_empty": 0,
+    "dice_mean": 0.7547078411244519,
+    "dice_std": 0.27848477893504364,
+    "dice_median": 0.8711008548882686,
+    "iou_mean": 0.6695571953892142,
+    "iou_std": 0.28921870153538953,
+    "iou_median": 0.7716375159099381,
+    "hd95_mean": 69.28396286681615,
+    "hd95_std": 121.6519236236755,
+    "hd95_median": 20.262889929485446,
+    "n_hd95_nan": 0
+  },
+  "ckpt": "/nfs/team/checkpoints/unet_p10/seed2.pt",
+  "meta": {
+    "tag": "unet",
+    "p": 10,
+    "seed": 2,
+    "iterations": 3000,
+    "n_L": 373,
+    "n_U": 0,
+    "pseudo_csv_sha256": null
+  }
+}
